@@ -11,7 +11,6 @@ I award myself one point per star, but only if I manage to solve it myself witho
 
 ## TODO
 
-- Day 12
 - Day 17
 - Day 19, part 2
 - Day 20 
@@ -156,9 +155,9 @@ Score: 2
 
 Leaderboard completion time: 13m46s
 
-### Day 12: TODO Hot Springs
+### Day 12: Hot Springs
 
-Punting on this puzzle for now. 
+Much like Anakin Skywalker, I hate sand^Wrecursion. I had to get help for this one.
 
 Score: 0
 
@@ -348,7 +347,7 @@ Leaderboard completion time: 7m03s
 1. Day 22 - TODO Sand Slabs: 29m38s
 1. Day 19 - Aplenty 1: 29m12s
 1. Day 05 - If You Give A Seed A Fertilizer: 26m37s
-1. Day 12 - TODO Hot Springs: 22m57s
+1. Day 12 - Hot Springs: 22m57s
 1. Day 18 - Lavaduct Lagoon: 20m55s
 1. Day 17 - TODO Clumsy Crucible: 20m00s
 1. Day 14 - Parabolic Reflector Dish: 17m15s.
