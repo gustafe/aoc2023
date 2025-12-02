@@ -11,7 +11,6 @@ I award myself one point per star, but only if I manage to solve it myself witho
 
 ## TODO
 
-- Day 17
 - Day 19, part 2
 - Day 20 
 - Day 21
@@ -101,9 +100,9 @@ Leaderboard completion time: 20m55s
 
 ### Day 17: Clumsy Crucible
 
-I have to give this a pass for now because of prior commitments. 
+Completed 2025-12-02.
 
-TODO
+I had to get help for this.
 
 Score: 0
 
@@ -349,7 +348,7 @@ Leaderboard completion time: 7m03s
 1. Day 05 - If You Give A Seed A Fertilizer: 26m37s
 1. Day 12 - Hot Springs: 22m57s
 1. Day 18 - Lavaduct Lagoon: 20m55s
-1. Day 17 - TODO Clumsy Crucible: 20m00s
+1. Day 17 - Clumsy Crucible: 20m00s
 1. Day 14 - Parabolic Reflector Dish: 17m15s.
 1. Day 07 - Camel Cards: 16m00s
 1. Day 16 - The Floor Will Be Lava: 15m30s

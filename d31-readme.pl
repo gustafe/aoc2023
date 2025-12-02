@@ -21,8 +21,6 @@ I award myself one point per star, but only if I manage to solve it myself witho
 
 =over
 
-=item Day 17
-
 =item Day 19, part 2
 
 =item Day 20 
