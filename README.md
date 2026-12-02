@@ -41,7 +41,7 @@ Score: 1
 
 Leaderboard completion time: 1h02m10s
 
-### Day 23: A Long Walk
+### [Day 23: A Long Walk](https://adventofcode.com/2023/day/23)
 
 TODO
 
@@ -49,7 +49,7 @@ Score: 0
 
 Leaderboard completion time: 38m20s
 
-### Day 22: Sand Slabs
+### [Day 22: Sand Slabs](https://adventofcode.com/2023/day/22)
 
 TODO
 
@@ -57,7 +57,7 @@ Score: 0
 
 Leaderboard completion time: 29m38s
 
-### Day 21: Step Counter
+### [Day 21: Step Counter](https://adventofcode.com/2023/day/21)
 
 Hardest problem of the year so far, gonna look at it later maybe. TODO.
 
@@ -65,7 +65,7 @@ Score: 0
 
 Leaderboard completion time: 1h19m03s
 
-### Day 20: Pulse Propagation
+### [Day 20: Pulse Propagation](https://adventofcode.com/2023/day/20)
 
 TODO
 
@@ -73,7 +73,7 @@ Score: 0
 
 Leaderboard completion time: 48m46s
 
-### Day 19: Aplenty
+### [Day 19: Aplenty](https://adventofcode.com/2023/day/19)
 
 Part one only for now. 
 

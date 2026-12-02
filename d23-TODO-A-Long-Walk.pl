@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 23: A Long Walk
+=head3 L<Day 23: A Long Walk|https://adventofcode.com/2023/day/23>
 
 =encoding utf8
 

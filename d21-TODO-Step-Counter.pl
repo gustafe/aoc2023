@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 21: Step Counter
+=head3 L<Day 21: Step Counter|https://adventofcode.com/2023/day/21>
 
 =encoding utf8
 

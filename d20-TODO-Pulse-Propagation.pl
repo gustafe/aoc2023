@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 20: Pulse Propagation
+=head3 L<Day 20: Pulse Propagation|https://adventofcode.com/2023/day/20>
 
 =encoding utf8
 

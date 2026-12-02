@@ -113,7 +113,7 @@ sub sec_to_hms {
 
 =pod
 
-=head3 Day 19: Aplenty
+=head3 L<Day 19: Aplenty|https://adventofcode.com/2023/day/19>
 
 =encoding utf8
 

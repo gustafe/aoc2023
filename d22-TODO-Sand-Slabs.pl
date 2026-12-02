@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 22: Sand Slabs
+=head3 L<Day 22: Sand Slabs|https://adventofcode.com/2023/day/22>
 
 =encoding utf8
 
